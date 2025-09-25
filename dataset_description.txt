@@ -1,0 +1,41 @@
+# Dataset Description
+
+Layihədə istifadə olunan datasetlər:
+
+1. **Transactions CSV files**:  
+   - Sütunlar: TransactionID, TransactionStartDateTime, TransactionEndDateTime, CardholderID, LocationID, TransactionTypeID, TransactionAmount  
+   - Məqsəd: Bütün tranzaksiya məlumatlarını birləşdirmək.
+
+2. **Dim_atm_location.csv**:  
+   - Sütunlar: LocationID, Location Name, No of ATMs, City, State, Country  
+   - Məqsəd: Hər bir ATM haqqında əlavə məlumat təmin etmək.
+
+3. **Dim_customers.csv**:  
+   - Sütunlar: CardholderID, First Name, Last Name, Gender, ATMID, Birth Date, Occupation, AccountType, IsMegabank  
+   - Məqsəd: Müştərilər haqqında demoqrafik məlumat təmin etmək.
+
+4. **Dim_transaction_type.csv**:  
+   - Sütunlar: TransactionTypeID, TransactionTypeName  
+   - Məqsəd: Hər bir tranzaksiyanın tipini müəyyənləşdirmək.
+
+---
+
+# Dataset Description
+
+Datasets used in this project:
+
+1. **Transactions CSV files**:  
+   - Columns: TransactionID, TransactionStartDateTime, TransactionEndDateTime, CardholderID, LocationID, TransactionTypeID, TransactionAmount  
+   - Purpose: To merge all transaction records into a unified dataset.
+
+2. **Dim_atm_location.csv**:  
+   - Columns: LocationID, Location Name, No of ATMs, City, State, Country  
+   - Purpose: To provide additional information about each ATM.
+
+3. **Dim_customers.csv**:  
+   - Columns: CardholderID, First Name, Last Name, Gender, ATMID, Birth Date, Occupation, AccountType, IsMegabank  
+   - Purpose: To provide demographic information about customers.
+
+4. **Dim_transaction_type.csv**:  
+   - Columns: TransactionTypeID, TransactionTypeName  
+   - Purpose: To identify the type of each transaction.

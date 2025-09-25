@@ -1,0 +1,51 @@
+﻿LocationID,Location Name,No of ATMs,City,State,Country
+TX-001,Mega Bank HQ,7,Houston,Texas,USA
+TX-002,Victoria Island ATM,3,Houston,Texas,USA
+TX-003,Ikeja ATM,3,Houston,Texas,USA
+TX-004,Lekki ATM,3,Houston,Texas,USA
+TX-005,Surulere ATM,3,Houston,Texas,USA
+TX-006,Festac ATM,3,Houston,Texas,USA
+TX-007,Apapa ATM,3,Houston,Texas,USA
+TX-008,Ikorodu ATM,3,Houston,Texas,USA
+TX-009,Yaba ATM,3,Houston,Texas,USA
+TX-010,Maryland ATM,3,Houston,Texas,USA
+TX-011,Ajah ATM,3,Houston,Texas,USA
+TX-012,Oshodi ATM,3,Houston,Texas,USA
+TX-013,Ogba ATM,3,Houston,Texas,USA
+TX-014,Ikoyi ATM,3,Houston,Texas,USA
+TX-015,Agege ATM,3,Houston,Texas,USA
+CO-001,Mega Bank Kano Branch ATM,5,Denver,Colorado,USA
+CO-002,Sabon Gari ATM,2,Denver,Colorado,USA
+CO-003,Fagge ATM,2,Denver,Colorado,USA
+CO-004,Nassarawa ATM,2,Denver,Colorado,USA
+CO-005,Kofar Ruwa ATM,2,Denver,Colorado,USA
+CO-006,Tarauni ATM,2,Denver,Colorado,USA
+CO-007,Dala ATM,2,Denver,Colorado,USA
+CO-008,Gwale ATM,2,Denver,Colorado,USA
+CO-009,Ungogo ATM,2,Denver,Colorado,USA
+CO-010,Warawa ATM,2,Denver,Colorado,USA
+FL-001,FCT Abuja ATM,5,Miami,Florida,USA
+FL-002,Kubwa ATM,2,Miami,Florida,USA
+FL-003,Garki ATM,2,Miami,Florida,USA
+FL-004,Maitama ATM,2,Miami,Florida,USA
+FL-005,Wuse ATM,2,Miami,Florida,USA
+FL-006,Lugbe ATM,2,Miami,Florida,USA
+Il-001,Enugu ATM,5,Aurora,Illinois,USA
+Il-002,Nsukka ATM,2,Joliet,Illinois,USA
+Il-003,Agbani ATM,2,Aurora,Illinois,USA
+Il-004,Abakpa ATM,2,Aurora,Illinois,USA
+Il-005,Awgu ATM,2,Chicago,Illinois,USA
+Il-006,Oji River ATM,2,Rockford,Illinois,USA
+Il-007,Udi ATM,2,Springfield,Illinois,USA
+Il-008,Nkanu ATM,2,Naperville,Illinois,USA
+Il-009,Emene ATM,2,Aurora,Illinois,USA
+CA-001,Port Harcourt ATM,5,Modesto,California,USA
+CA-002,Bonny ATM,2,San Diego,California,USA
+CA-003,Okrika ATM,2,Riverside,California,USA
+CA-004,Obio-Akpor ATM,2,Oakland,California,USA
+CA-005,Eleme ATM,2,San Jose,California,USA
+CA-006,Emohua ATM,2,San Francisco,California,USA
+CA-007,Gokana ATM,2,Sacramento,California,USA
+CA-008,Oyigbo ATM,2,Santa Clarita,California,USA
+CA-009,Ahoada ATM,2,Los Angeles,California,USA
+CA-010,Opobo ATM,2,Irvine,California,USA
